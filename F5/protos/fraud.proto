@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+package pulsepay.fraud.v1;
+
+service FraudDetectionService {
+  rpc EvaluateTransfer (TransferRiskRequest) returns (TransferRiskResponse);
+}
+
+message TransferRiskRequest {
+  string transfer_id = 1;
+  string user_id = 2;
+  string source_account_id = 3;
+  string target_account_id = 4;
+  string amount = 5;
+  string currency = 6;
+  string reference = 7;
+}
+
+message TransferRiskResponse {
+  bool approved = 1;
+  int32 risk_score = 2;
+  string risk_level = 3; // "LOW", "MEDIUM", "HIGH"
+  string reason = 4;
+}

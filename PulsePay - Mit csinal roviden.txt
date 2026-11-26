@@ -1,0 +1,11 @@
+Összehasonlítás: Revolut "agya" (biztonságosan és gyorsan kezeli a pénzmozgást)
+
+* Több devizanemet kezel, IBAN-okat validál, egyenlegeket számol
+* Utalás előtt ellenőrzi, a tranzakciót, hogy mennyire gyanús csalásra
+* Duplikált tranzakció elleni védelem
+* Utalásnál először összeget zárol, majd továbbít másik bank felé. Amennyiben a partnerbank service nem aktív, akkor megszakítja a kapcsolatot, majd iteratívan újrapróbálkozik
+* Valós időben jelzi hol tart az utalás
+
+* Egyszerre több utalás indítható
+* Mindenki csak a saját számláját láthatja
+* GraphQL weboldalak és telefonok számára biztosítja, hogy 1 kéréssel lekérhető legyen az összes számla, egyenleg, tranzakció
